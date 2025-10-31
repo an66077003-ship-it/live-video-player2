@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>লাইভ ভিডিও প্লেয়ার</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="player-container">
+        <h1>সরাসরি ভিডিও প্লেয়ার</h1>
+        <input type="text" id="videoUrl" placeholder="এখানে ভিডিওর HLS/MP4 URL পেস্ট করুন">
+        <button id="loadButton">ভিডিও লোড করুন</button>
+        <video id="liveVideoPlayer" controls autoplay muted width="100%" height="auto">
+            আপনার ব্রাউজার HTML ভিডিও সাপোর্ট করে না।
+        </video>
+        <p class="note">দ্রষ্টব্য: সরাসরি RTMP/RTMPS লিংক এখানে কাজ করবে না। HLS (.m3u8) বা MP4/WebM ভিডিও লিংক ব্যবহার করুন।</p>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+</html>
